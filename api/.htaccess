@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^monitoring/([0-9]+)$ monitoring.php?id=$1 [QSA,L]
+RewriteRule ^monitoring$ monitoring.php [QSA,L]
